@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "مصروفي اليومي",
+  "short_name": "مصروفي",
+  "description": "إدارة المصروفات اليومية والميزانية",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f7f5",
+  "theme_color": "#145b49",
+  "icons": [
+    {"src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}
+  ]
+}
